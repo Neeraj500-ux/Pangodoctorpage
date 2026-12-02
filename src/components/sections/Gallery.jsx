@@ -316,7 +316,7 @@ export default function Gallery() {
   const rowTwo = content.doctors.slice(half);
 
   return (
-    <section className="scroll-mt-16 bg-violet-50 py-12 sm:py-16 lg:py-20">
+    <section className="scroll-mt-16 bg-violet-50 pb-4 pt-12 sm:pb-6 sm:pt-16 lg:pb-8 lg:pt-20">
       <style>{styles}</style>
 
       <div ref={ref}>
