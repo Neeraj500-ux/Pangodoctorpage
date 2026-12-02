@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from "react";
-import Section from "../ui/Section";
 
 // =====================================================================
 // CONTENT - edit the text, links and image paths for this section here
@@ -104,7 +103,7 @@ const styles = `
 }
 `;
 
-const edgeFade = "linear-gradient(to right, transparent, #000 7%, #000 93%, transparent)";
+const edgeFade = "linear-gradient(to right, transparent, #000 3%, #000 97%, transparent)";
 
 // One row. It scrolls by itself, but the person can swipe, drag, use the trackpad or keyboard
 // at any time. Auto-scroll pauses while they do, then picks up again from where they stopped.
@@ -317,26 +316,28 @@ export default function Gallery() {
   const rowTwo = content.doctors.slice(half);
 
   return (
-    <Section bg="bg-violet-50">
+    <section className="scroll-mt-16 bg-violet-50 py-12 sm:py-16 lg:py-20">
       <style>{styles}</style>
 
       <div ref={ref}>
-        <h2
-          className={`mx-auto max-w-2xl text-balance text-center font-heading text-3xl font-bold leading-tight text-violet-600 sm:text-4xl ${head.className}`}
-          style={head.style}
-        >
-          {content.heading}
-        </h2>
+        <div className="px-4 sm:px-5">
+          <h2
+            className={`mx-auto max-w-2xl text-balance text-center font-heading text-3xl font-bold leading-tight text-violet-600 sm:text-4xl ${head.className}`}
+            style={head.style}
+          >
+            {content.heading}
+          </h2>
+        </div>
 
         <div
-          className={`mt-8 space-y-3 rounded-2xl border border-violet-100 bg-white/70 p-3 shadow-[0_12px_32px_-18px_rgba(76,29,149,0.45)] sm:space-y-4 sm:p-5 ${panel.className}`}
+          className={`mt-8 w-full space-y-3 border-y border-violet-100 bg-white/70 px-0 py-3 shadow-[0_12px_32px_-18px_rgba(76,29,149,0.45)] sm:space-y-4 sm:py-5 ${panel.className}`}
           style={panel.style}
         >
-          <p className="text-center text-xs font-bold tracking-wide text-slate-500 sm:text-sm">{content.label}</p>
+          <p className="px-4 text-center text-xs font-bold tracking-wide text-slate-500 sm:text-sm">{content.label}</p>
           <MarqueeRow photos={rowOne} speed={content.speed} resumeAfterMs={content.resumeAfterMs} showNames={content.showNames} />
           <MarqueeRow photos={rowTwo} reverse speed={content.speed} resumeAfterMs={content.resumeAfterMs} showNames={content.showNames} />
         </div>
       </div>
-    </Section>
+    </section>
   );
 }
