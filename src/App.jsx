@@ -1,4 +1,3 @@
-import Navbar from "./components/sections/Navbar";
 import Hero from "./components/sections/Hero";
 import Discover from "./components/sections/Discover";
 import Audience from "./components/sections/Audience";
@@ -26,7 +25,6 @@ import EcgDivider from "./components/ui/EcgDivider";
 export default function App() {
   return (
     <div id="top">
-      <Navbar />
       <main>
         <Hero />
         <EcgDivider />
