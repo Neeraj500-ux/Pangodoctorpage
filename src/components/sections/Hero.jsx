@@ -16,7 +16,12 @@ const content = {
     { text: "& " },
     { text: "Additional Income Up To 60 Lakhs per year ", tone: "brand" },
     { text: "In Next 3 Days " },
-    { text: "Without Depending On Daily OPDs", tone: "accent" },
+    {
+      text: "Without Depending On Daily OPDs",
+      tone: "brand",
+      className:
+        "rounded-md bg-violet-200/80 px-1.5 py-0.5 text-violet-900 [box-decoration-break:clone] [-webkit-box-decoration-break:clone]",
+    },
     { text: ", More Clinical Hours Or Aggressive Marketing" },
   ],
   subheadline:
@@ -77,7 +82,7 @@ export default function Hero() {
         />
 
         {/* Subheadline */}
-        <p className="mx-auto mt-3 max-w-2xl text-sm leading-snug text-slate-600 sm:mt-6 sm:text-lg sm:leading-relaxed">
+        <p className="mx-auto mt-3 max-w-2xl text-sm font-bold leading-snug text-slate-600 sm:mt-6 sm:text-lg sm:leading-relaxed">
           {content.subheadline}
         </p>
 

@@ -215,9 +215,11 @@ export default function Audience() {
         {/* Call to action */}
         <div className={`mx-auto mt-10 max-w-3xl ${cta.className}`} style={cta.style}>
           <div className="aud-cta">
-            <Button variant="light" full size="md" className="flex-col py-3.5">
-              <span className="text-base font-bold">{content.buttonTitle}</span>
-              <span className="text-sm font-normal">{content.buttonSubtitle}</span>
+            <Button variant="primary" full size="md" className="py-3.5">
+              <span className="flex flex-col items-center gap-0.5 text-center">
+                <span className="whitespace-nowrap text-lg font-bold leading-tight sm:text-xl">{content.buttonTitle}</span>
+                <span className="text-sm font-medium leading-tight opacity-95 sm:text-base">{content.buttonSubtitle}</span>
+              </span>
             </Button>
           </div>
         </div>

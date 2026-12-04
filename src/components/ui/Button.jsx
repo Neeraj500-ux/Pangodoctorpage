@@ -6,10 +6,10 @@ const ctaLink = "#register";
 // To change the button colour later, edit the 4 --cta-* values in ".cta-btn" only.
 const styles = `
 .cta-btn {
-    --cta-base: #543BE4;       /* main colour */
-    --cta-dark: #4329C4;       /* darker edge of the gradient */
-    --cta-bright: #6C55F0;     /* lighter middle of the gradient */
-    --cta-rgb: 84, 59, 228;    /* same as --cta-base, as R, G, B (for glow + shadow) */
+    --cta-base: #2563EB;       /* main colour */
+    --cta-dark: #1D4ED8;       /* darker edge of the gradient */
+    --cta-bright: #3B82F6;     /* lighter middle of the gradient */
+    --cta-rgb: 37, 99, 235;    /* same as --cta-base, as R, G, B (for glow + shadow) */
 
     position: relative;
     isolation: isolate;
@@ -17,7 +17,7 @@ const styles = `
     box-shadow: 0 10px 24px -8px var(--cta-shadow);
 }
 .cta-btn:focus-visible {
-    outline: 3px solid #c4b8fb;
+    outline: 3px solid #93c5fd;
     outline-offset: 3px;
 }
 
