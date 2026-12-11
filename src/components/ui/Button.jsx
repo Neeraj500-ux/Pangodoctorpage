@@ -1,3 +1,5 @@
+import { useRegistrationModal } from "./RegistrationModal";
+
 // Every button on the page goes here. Put your registration / payment link.
 const ctaLink = "#register";
 
@@ -97,13 +99,24 @@ export default function Button({
   full = false,
   fullOnMobile = true, // md / lg buttons stretch across the screen on phones
   className = "",
+  onClick,
   ...props
 }) {
+  const modal = useRegistrationModal();
   const width = full ? "w-full" : fullOnMobile && size !== "sm" ? "w-full sm:w-auto" : "w-auto";
+
+  const handleClick = (e) => {
+    if (onClick) onClick(e);
+    if (!e.defaultPrevented && href === ctaLink && modal) {
+      e.preventDefault();
+      modal.openModal();
+    }
+  };
 
   return (
     <a
       href={href}
+      onClick={handleClick}
       {...props}
       className={`cta-btn ${variants[variant]} inline-flex max-w-full items-center justify-center text-center font-heading font-semibold leading-snug transition duration-200 hover:-translate-y-0.5 active:translate-y-0 active:scale-[.98] ${sizes[size]} ${width} ${className}`}
     >

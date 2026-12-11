@@ -15,7 +15,7 @@ const content = {
     { text: "Helping doctors build ethical, HyperScalable practices", bold: true },
     { text: " that protect both their reputation and their future." },
   ],
-  image: { src: "/images/founder.svg", alt: "Azhar Ali Sayed" },
+  image: { src: "/images/azhar-ali-sayed.webp", alt: "Azhar Ali Sayed" },
 };
 // =====================================================================
 

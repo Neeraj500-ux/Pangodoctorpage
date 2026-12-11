@@ -25,7 +25,7 @@ const content = {
     { text: "Activate Ethical Income Streams", icon: "FaIndianRupeeSign" },
     { text: "Create Long-Term Professional Stability", icon: "FaShieldHeart" },
   ],
-  image: { src: "/images/intro-doctor.svg", alt: "Doctor holding a tablet" },
+  image: { src: "/images/doctor-growth-opportunities.webp", alt: "Doctor exploring practice-growth opportunities" },
 };
 // =====================================================================
 

@@ -9,10 +9,6 @@ import CtaBlock from "../ui/CtaBlock";
 // CONTENT - edit the text, links and image paths for this section here
 // =====================================================================
 // `highlight: true` makes a card solid violet. Edit badge text / values per card.
-// Tip for speed: export the kit images as optimised .webp/.svg and keep
-// every one at the same intrinsic size (IMAGE_W x IMAGE_H below).
-const kit = (n) => `/images/kit-${n}.svg`;
-
 // Intrinsic image size. Reserves space before the image loads (no layout shift).
 const IMAGE_W = 480;
 const IMAGE_H = 300;
@@ -34,7 +30,7 @@ const content = {
       value: "Value: ₹3999",
       free: false,
       highlight: true,
-      image: kit(1),
+      image: "/images/three-live-training-sessions.webp",
     },
     {
       title: "Practical frameworks and checklists",
@@ -42,7 +38,7 @@ const content = {
       badge: "Instant access",
       value: "Value: ₹2999",
       free: true,
-      image: kit(2),
+      image: "/images/practical-frameworks-checklists.webp",
     },
     {
       title: "Private challenge community",
@@ -50,7 +46,7 @@ const content = {
       badge: "Instant access",
       value: "Value: ₹2999",
       free: true,
-      image: kit(3),
+      image: "/images/private-challenge-community-Photoroom.webp",
     },
     {
       title: "Bonus training resources",
@@ -58,7 +54,7 @@ const content = {
       badge: "Instant access",
       value: "Value: ₹2999",
       free: true,
-      image: kit(4),
+      image: "/images/bonus-training-resources.webp",
     },
     {
       title: "Implementation guidance",
@@ -66,7 +62,7 @@ const content = {
       badge: "Instant access",
       value: "Value: ₹2999",
       free: true,
-      image: kit(5),
+      image: "/images/implementation-guidance.webp",
     },
     {
       title: "Lifetime access to challenge materials",
@@ -74,7 +70,7 @@ const content = {
       badge: "Instant access",
       value: "Value: ₹2999",
       free: true,
-      image: kit(6),
+      image: "/images/lifetime-challenge-materials.webp",
     },
   ],
   freeLabel: "Free",

@@ -26,7 +26,7 @@ const content = {
       title: "Why OPD Is The Real Risk",
       text: "Discover The Hidden Weakness Of Time-Based Medical Practice And Why **Authority Is The Real Asset.**",
       tags: ["Fast Clarity", "Immediate Awareness", "Zero Guesswork"],
-      image: "/images/day-1.svg",
+      image: "/images/day-1-opd-risk.webp",
     },
     {
       day: "Day 2",
@@ -34,7 +34,7 @@ const content = {
       title: "Build The Hyper Scalable Doctor Framework",
       text: "Understand The Structure Modern Practices Use To Build **Credibility And Leverage.**",
       tags: ["Structure", "Simplicity", "Momentum"],
-      image: "/images/day-2.svg",
+      image: "/images/doctor-presenting-practice-flowchart.webp",
     },
     {
       day: "Day 3",
@@ -42,7 +42,7 @@ const content = {
       title: "Activate Your Scalable Practice Model",
       text: "Learn How To Activate **Ethical Income Streams** And Create Stability Beyond Consultations.",
       tags: ["Activation", "Speed", "Visible Results"],
-      image: "/images/day-3.svg",
+      image: "/images/day-3-scalable-practice-model.webp",
     },
   ],
   buttonLabel: "Yes — I Want These Results In Just 3 Days",

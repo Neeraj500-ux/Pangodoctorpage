@@ -15,7 +15,7 @@ const content = {
   introBold: "The HYPER SCALABLE DOCTOR™ CHALLENGE focuses on:",
   list: ["Authority", "Credibility", "Ethical monetization", "Long-term stability"],
   closing: "When those elements align, your practice becomes stronger instead of more exhausting.",
-  image: { src: "/images/real-reason.svg", alt: "Presenter showing the Hyper Scalable Doctor framework" },
+  image: { src: "/images/hyper-scalable-doctor-framework.webp", alt: "Presenter showing the Hyper Scalable Doctor framework" },
 };
 // =====================================================================
 

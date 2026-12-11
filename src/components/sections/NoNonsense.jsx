@@ -28,7 +28,7 @@ const content = {
     { text: "Authority-Based Positioning", icon: "FaBullseye" },
     { text: "Ethical Leverage Inside Your Existing Patient Base", icon: "FaHandshake" },
   ],
-  image: { src: "/images/nonsense-doctor.svg", alt: "Doctor with patients" },
+  image: { src: "/images/doctor-workflow-system.webp", alt: "Doctor presenting a practical workflow system" },
 };
 // =====================================================================
 
@@ -141,7 +141,7 @@ export default function NoNonsense() {
             <img
               src={content.image.src}
               alt={content.image.alt}
-              className="relative aspect-[4/5] w-full rounded-2xl object-cover object-top shadow-lg ring-4 ring-white"
+              className="relative aspect-[4/5] w-full rounded-2xl bg-violet-100 object-contain p-1 shadow-lg ring-4 ring-white"
             />
             <span
               aria-hidden="true"

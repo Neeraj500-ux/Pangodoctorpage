@@ -13,10 +13,10 @@ const content = {
   subheading: "Real Doctors Share Their Experience In Their Own Words.",
   enableSoundLabel: "Enable sound",
   videos: [
-    { video: "", poster: "/images/testimonial-1.svg", alt: "Doctor testimonial 1" },
-    { video: "", poster: "/images/testimonial-2.svg", alt: "Doctor testimonial 2" },
-    { video: "", poster: "/images/testimonial-3.svg", alt: "Doctor testimonial 3" },
-    { video: "", poster: "/images/testimonial-4.svg", alt: "Doctor testimonial 4" },
+    { video: "", poster: "/images/Dr Ashish Jain.webp", alt: "Doctor testimonial from Dr Ashish Jain" },
+    { video: "", poster: "/images/Dr Bhavna.webp", alt: "Doctor testimonial from Dr Bhavna" },
+    { video: "", poster: "/images/Dr Bhushan.webp", alt: "Doctor testimonial from Dr Bhushan" },
+    { video: "", poster: "/images/Dr Gulshan Rohra.webp", alt: "Doctor testimonial from Dr Gulshan Rohra" },
   ],
 };
 // =====================================================================

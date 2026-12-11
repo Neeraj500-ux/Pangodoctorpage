@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5f3ff" />
+      <stop offset="100%" stop-color="#ede9fe" />
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="160" y1="70" x2="480" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5b21b6" />
+      <stop offset="100%" stop-color="#3b0764" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#4c1d95" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <!-- Soft backdrop -->
+  <rect width="640" height="400" rx="24" fill="url(#bgGrad)" />
+  <circle cx="110" cy="85" r="70" fill="#ddd6fe" fill-opacity="0.45" />
+  <circle cx="545" cy="315" r="85" fill="#c4b5fd" fill-opacity="0.35" />
+
+  <!-- Subtle medical crosses -->
+  <path d="M84 260h8v12h12v8H92v12h-8v-12H72v-8h12z" fill="#7c3aed" fill-opacity="0.14" />
+  <path d="M540 76h6v9h9v6h-9v9h-6v-9h-9v-6h9z" fill="#7c3aed" fill-opacity="0.14" />
+
+  <!-- Center Laptop / Challenge Portal Mockup -->
+  <g filter="url(#cardShadow)">
+    <rect x="150" y="64" width="340" height="220" rx="16" fill="#1e1b4b" />
+    <rect x="162" y="76" width="316" height="196" rx="10" fill="url(#screenGrad)" />
+    <!-- Top bar inside screen -->
+    <circle cx="180" cy="92" r="4" fill="#a78bfa" />
+    <circle cx="194" cy="92" r="4" fill="#c4b5fd" />
+    <circle cx="208" cy="92" r="4" fill="#ddd6fe" />
+    <!-- Screen title -->
+    <text x="320" y="132" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#ddd6fe" letter-spacing="1.2">3-DAY HYPER SCALABLE DOCTOR</text>
+    <text x="320" y="160" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" fill="#ffffff">BONUS BUNDLE</text>
+    <!-- 3-day pills -->
+    <rect x="196" y="182" width="76" height="28" rx="14" fill="#7c3aed" />
+    <text x="234" y="200" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#ffffff">DAY 1</text>
+    <rect x="282" y="182" width="76" height="28" rx="14" fill="#7c3aed" />
+    <text x="320" y="200" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#ffffff">DAY 2</text>
+    <rect x="368" y="182" width="76" height="28" rx="14" fill="#7c3aed" />
+    <text x="406" y="200" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#ffffff">DAY 3</text>
+    <!-- Progress bar -->
+    <rect x="210" y="228" width="220" height="10" rx="5" fill="#4c1d95" />
+    <rect x="210" y="228" width="165" height="10" rx="5" fill="#10b981" />
+    <!-- Laptop base -->
+    <path d="M122 286h396c4 0 8 3 8 7v4c0 7-6 13-13 13H127c-7 0-13-6-13-13v-4c0-4 4-7 8-7z" fill="#312e81" />
+    <rect x="282" y="286" width="76" height="6" rx="3" fill="#6366f1" />
+  </g>
+
+  <!-- Left Bonus Playbook Card -->
+  <g filter="url(#cardShadow)" transform="rotate(-6 132 230)">
+    <rect x="64" y="156" width="136" height="168" rx="14" fill="#ffffff" stroke="#ddd6fe" stroke-width="2" />
+    <rect x="80" y="174" width="64" height="20" rx="10" fill="#ede9fe" />
+    <text x="112" y="188" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#6d28d9">BONUS #1</text>
+    <rect x="80" y="208" width="104" height="10" rx="5" fill="#4c1d95" />
+    <rect x="80" y="226" width="84" height="8" rx="4" fill="#a78bfa" />
+    <rect x="80" y="246" width="96" height="8" rx="4" fill="#e2e8f0" />
+    <rect x="80" y="262" width="78" height="8" rx="4" fill="#e2e8f0" />
+    <circle cx="90" cy="294" r="10" fill="#10b981" fill-opacity="0.18" />
+    <path d="M86 294l3 3 6-6" stroke="#059669" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="106" y="290" width="68" height="8" rx="4" fill="#cbd5e1" />
+  </g>
+
+  <!-- Right Bonus Checklist / Templates Card -->
+  <g filter="url(#cardShadow)" transform="rotate(6 508 230)">
+    <rect x="440" y="156" width="136" height="168" rx="14" fill="#ffffff" stroke="#ddd6fe" stroke-width="2" />
+    <rect x="456" y="174" width="64" height="20" rx="10" fill="#ede9fe" />
+    <text x="488" y="188" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#6d28d9">BONUS #2</text>
+    <rect x="456" y="208" width="104" height="10" rx="5" fill="#4c1d95" />
+    <rect x="456" y="226" width="90" height="8" rx="4" fill="#a78bfa" />
+    <rect x="456" y="248" width="100" height="26" rx="8" fill="#f5f3ff" stroke="#ddd6fe" />
+    <rect x="466" y="257" width="62" height="8" rx="4" fill="#7c3aed" />
+    <rect x="456" y="284" width="100" height="26" rx="8" fill="#ecfdf5" stroke="#a7f3d0" />
+    <rect x="466" y="293" width="72" height="8" rx="4" fill="#059669" />
+  </g>
+
+  <!-- Worth ₹10,000/- FREE Pill Badge -->
+  <g filter="url(#cardShadow)">
+    <rect x="210" y="330" width="220" height="42" rx="21" fill="url(#goldGrad)" />
+    <text x="320" y="356" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#1e1b4b">WORTH ₹10,000/- • FREE</text>
+  </g>
+</svg>

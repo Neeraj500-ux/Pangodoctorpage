@@ -20,11 +20,13 @@ import BundleCta from "./components/sections/BundleCta";
 import Footer from "./components/sections/Footer";
 import StickyCta from "./components/sections/StickyCta";
 import EcgDivider from "./components/ui/EcgDivider";
+import { RegistrationProvider } from "./components/ui/RegistrationModal";
 
 // The page is just these sections in order. Reorder, remove or duplicate any line.
 export default function App() {
   return (
-    <div id="top">
+    <RegistrationProvider>
+      <div id="top">
       <main>
         <Hero />
         <EcgDivider />
@@ -51,6 +53,7 @@ export default function App() {
       </main>
       <Footer />
       <StickyCta />
-    </div>
+      </div>
+    </RegistrationProvider>
   );
 }

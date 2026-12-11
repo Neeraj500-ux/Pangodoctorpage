@@ -12,8 +12,8 @@ import CtaBlock from "../ui/CtaBlock";
 const SECTION_BG = "bg-violet-950";
 
 // Intrinsic image size (reserves space, prevents layout shift).
-const IMAGE_W = 400;
-const IMAGE_H = 400;
+const IMAGE_W = 1280;
+const IMAGE_H = 720;
 
 const content = {
   eyebrow: "Act now and get these high-value bonuses free",
@@ -28,13 +28,13 @@ const content = {
       label: "Bonus #1",
       title: "The Doctor Authority Framework",
       text: "This bonus gives you the clarity and structure most doctors never have. It eliminates the guesswork and shows you exactly where to focus for the fastest results.",
-      image: "/images/bonus-1.svg",
+      image: "/images/doctor-authority-framework-bonus.webp",
     },
     {
       label: "Bonus #2",
       title: "Ethical Patient Education System",
       text: "This is your shortcut to implementation. Instead of building everything from scratch, you plug in proven templates that remove friction and multiply your momentum.",
-      image: "/images/bonus-2.svg",
+      image: "/images/ethical-patient-education-bonus.webp",
     },
   ],
   buttonLabel: "Yes — I want these results in just 3 days",
@@ -61,7 +61,7 @@ const BonusCard = memo(function BonusCard({ bonus, flip }) {
             height={IMAGE_H}
             loading="lazy"
             decoding="async"
-            className="mx-auto aspect-square w-full max-w-[260px] rounded-2xl bg-violet-100 object-cover transition-transform duration-300 group-hover:scale-[1.03] motion-reduce:transition-none md:max-w-none"
+            className="mx-auto aspect-video w-full max-w-xl rounded-2xl bg-violet-100 object-contain transition-transform duration-300 group-hover:scale-[1.03] motion-reduce:transition-none md:max-w-none"
           />
         </div>
 

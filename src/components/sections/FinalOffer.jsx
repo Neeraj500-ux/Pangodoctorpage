@@ -43,7 +43,7 @@ export default function FinalOffer() {
         </p>
 
         {/* Offer card */}
-        <div className="relative mt-12 overflow-hidden rounded-3xl bg-gradient-to-b from-violet-600 to-violet-950 px-5 pb-8 pt-12 text-center shadow-xl shadow-violet-900/20 sm:px-8 sm:pb-10">
+        <div className="relative mt-12 rounded-3xl bg-gradient-to-b from-violet-600 to-violet-950 px-5 pb-8 pt-12 text-center shadow-xl shadow-violet-900/20 sm:px-8 sm:pb-10">
           <span className="absolute left-1/2 top-0 flex -translate-x-1/2 -translate-y-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-white px-4 py-2 text-xs font-bold tracking-wide text-violet-700 shadow-md ring-1 ring-violet-200 sm:text-sm">
             <Gift className="h-4 w-4" aria-hidden="true" />
             {content.cardBadge}
