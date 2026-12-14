@@ -125,27 +125,27 @@ export function RegistrationProvider({ children }) {
 
       {isOpen && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/65 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-slate-950/65 p-2 backdrop-blur-sm sm:p-4"
           role="dialog"
           aria-modal="true"
           aria-labelledby="register-modal-title"
           onClick={closeModal}
         >
           <div
-            className="relative w-full max-w-md rounded-3xl bg-white p-6 shadow-2xl ring-1 ring-violet-200 sm:p-8"
+            className="relative my-auto max-h-[calc(100dvh-1rem)] w-full max-w-md overflow-y-auto rounded-2xl bg-white p-4 shadow-2xl ring-1 ring-violet-200 sm:max-h-[calc(100dvh-2rem)] sm:rounded-3xl sm:p-8"
             onClick={(e) => e.stopPropagation()}
           >
             <button
               type="button"
               onClick={closeModal}
               aria-label="Close registration form"
-              className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full text-slate-500 transition hover:bg-violet-50 hover:text-violet-700"
+              className="absolute right-2 top-2 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-slate-500 shadow-sm transition hover:bg-violet-50 hover:text-violet-700 sm:right-4 sm:top-4"
             >
               <X className="h-5 w-5" />
             </button>
 
             {status === "success" ? (
-              <div className="py-4 text-center">
+              <div className="py-2 text-center sm:py-4">
                 <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-100 text-emerald-600">
                   <CheckCircle2 className="h-8 w-8" />
                 </div>
@@ -181,27 +181,27 @@ export function RegistrationProvider({ children }) {
             ) : (
               <>
                 <div className="text-center">
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-violet-100 px-3 py-1 text-xs font-bold tracking-wide text-violet-700">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-violet-100 px-2.5 py-1 text-[10px] font-bold tracking-wide text-violet-700 sm:px-3 sm:text-xs">
                     <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
                     3-Day Hyper Scalable Doctor™ Challenge
                   </span>
                   <h2
                     id="register-modal-title"
-                    className="mt-3 font-heading text-2xl font-bold leading-snug text-violet-950"
+                    className="mt-2 pr-6 font-heading text-xl font-bold leading-tight text-violet-950 sm:mt-3 sm:pr-0 sm:text-2xl sm:leading-snug"
                   >
                     Reserve Your Spot Now
                   </h2>
-                  <p className="mt-1.5 text-sm text-slate-600">
+                  <p className="mt-1.5 text-[13px] leading-5 text-slate-600 sm:text-sm">
                     Enter your details below to register &amp; unlock your ₹10,000/- bonus bundle free.
                   </p>
                 </div>
 
-                <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+                <form onSubmit={handleSubmit} className="mt-4 space-y-3 sm:mt-6 sm:space-y-4">
                   <fieldset>
-                    <legend className="text-xs font-bold uppercase tracking-wider text-slate-700">
+                    <legend className="text-[10px] font-bold uppercase tracking-wider text-slate-700 sm:text-xs">
                       Choose Your Group
                     </legend>
-                    <div className="mt-2 grid gap-2 sm:grid-cols-3">
+                    <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3">
                       {GROUPS.map((group) => {
                         const selected = form.groupId === group.id;
                         return (
@@ -213,17 +213,17 @@ export function RegistrationProvider({ children }) {
                               setErrorMsg("");
                             }}
                             aria-pressed={selected}
-                            className={`rounded-xl border p-3 text-left transition focus:outline-none focus:ring-2 focus:ring-violet-300 ${
+                            className={`min-h-[70px] rounded-xl border p-2.5 text-left transition focus:outline-none focus:ring-2 focus:ring-violet-300 sm:min-h-0 sm:p-3 ${
                               selected
                                 ? "border-violet-600 bg-violet-600 text-white shadow-md"
                                 : "border-violet-200 bg-violet-50 text-violet-900 hover:border-violet-400 hover:bg-violet-100"
                             }`}
                           >
-                            <span className="flex items-center gap-1.5 text-sm font-extrabold">
-                              <UsersRound className="h-4 w-4" aria-hidden="true" />
+                            <span className="flex items-center gap-1 text-xs font-extrabold sm:gap-1.5 sm:text-sm">
+                              <UsersRound className="h-3.5 w-3.5 sm:h-4 sm:w-4" aria-hidden="true" />
                               {group.label}
                             </span>
-                            <span className={`mt-1 block text-xs ${selected ? "text-violet-100" : "text-slate-600"}`}>
+                            <span className={`mt-1 block text-[10px] leading-tight sm:text-xs ${selected ? "text-violet-100" : "text-slate-600"}`}>
                               {group.description}
                             </span>
                           </button>
@@ -235,11 +235,11 @@ export function RegistrationProvider({ children }) {
                   <div>
                     <label
                       htmlFor="reg-name"
-                      className="block text-xs font-bold uppercase tracking-wider text-slate-700"
+                      className="block text-[10px] font-bold uppercase tracking-wider text-slate-700 sm:text-xs"
                     >
                       Full Name
                     </label>
-                    <div className="relative mt-1.5">
+                    <div className="relative mt-1">
                       <User
                         className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-violet-500"
                         aria-hidden="true"
@@ -253,7 +253,7 @@ export function RegistrationProvider({ children }) {
                         value={form.name}
                         onChange={handleChange}
                         placeholder="Dr. Aarav Sharma"
-                        className="w-full rounded-xl border border-slate-300 bg-slate-50/70 py-3 pl-10 pr-4 text-sm text-slate-900 placeholder-slate-400 transition focus:border-violet-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-200"
+                        className="h-11 w-full rounded-xl border border-slate-300 bg-slate-50/70 pl-10 pr-4 text-sm text-slate-900 placeholder-slate-400 transition focus:border-violet-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-200 sm:h-auto sm:py-3"
                       />
                     </div>
                   </div>
@@ -261,11 +261,11 @@ export function RegistrationProvider({ children }) {
                   <div>
                     <label
                       htmlFor="reg-phone"
-                      className="block text-xs font-bold uppercase tracking-wider text-slate-700"
+                      className="block text-[10px] font-bold uppercase tracking-wider text-slate-700 sm:text-xs"
                     >
                       Phone / WhatsApp Number
                     </label>
-                    <div className="relative mt-1.5">
+                    <div className="relative mt-1">
                       <Phone
                         className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-violet-500"
                         aria-hidden="true"
@@ -279,7 +279,8 @@ export function RegistrationProvider({ children }) {
                         value={form.phone}
                         onChange={handleChange}
                         placeholder="+91 98765 43210"
-                        className="w-full rounded-xl border border-slate-300 bg-slate-50/70 py-3 pl-10 pr-4 text-sm text-slate-900 placeholder-slate-400 transition focus:border-violet-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-200"
+                        inputMode="tel"
+                        className="h-11 w-full rounded-xl border border-slate-300 bg-slate-50/70 pl-10 pr-4 text-sm text-slate-900 placeholder-slate-400 transition focus:border-violet-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-200 sm:h-auto sm:py-3"
                       />
                     </div>
                   </div>
@@ -287,11 +288,11 @@ export function RegistrationProvider({ children }) {
                   <div>
                     <label
                       htmlFor="reg-email"
-                      className="block text-xs font-bold uppercase tracking-wider text-slate-700"
+                      className="block text-[10px] font-bold uppercase tracking-wider text-slate-700 sm:text-xs"
                     >
                       Email Address
                     </label>
-                    <div className="relative mt-1.5">
+                    <div className="relative mt-1">
                       <Mail
                         className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-violet-500"
                         aria-hidden="true"
@@ -305,7 +306,8 @@ export function RegistrationProvider({ children }) {
                         value={form.email}
                         onChange={handleChange}
                         placeholder="doctor@clinic.com"
-                        className="w-full rounded-xl border border-slate-300 bg-slate-50/70 py-3 pl-10 pr-4 text-sm text-slate-900 placeholder-slate-400 transition focus:border-violet-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-200"
+                        inputMode="email"
+                        className="h-11 w-full rounded-xl border border-slate-300 bg-slate-50/70 pl-10 pr-4 text-sm text-slate-900 placeholder-slate-400 transition focus:border-violet-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-violet-200 sm:h-auto sm:py-3"
                       />
                     </div>
                   </div>
@@ -319,7 +321,7 @@ export function RegistrationProvider({ children }) {
                   <button
                     type="submit"
                     disabled={status === "submitting"}
-                    className="cta-btn cta-primary mt-2 inline-flex min-h-[52px] w-full items-center justify-center rounded-full px-6 py-3.5 font-heading text-base font-semibold text-white transition duration-200 hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-70"
+                    className="cta-btn cta-primary mt-1 inline-flex min-h-[50px] w-full items-center justify-center rounded-full px-5 py-3 font-heading text-sm font-semibold text-white transition duration-200 hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-70 sm:mt-2 sm:min-h-[52px] sm:px-6 sm:py-3.5 sm:text-base"
                   >
                     <span className="cta-shine" aria-hidden="true" />
                     <span className="relative z-10">
@@ -327,7 +329,7 @@ export function RegistrationProvider({ children }) {
                     </span>
                   </button>
 
-                  <p className="flex items-center justify-center gap-1.5 pt-1 text-xs text-slate-500">
+                  <p className="flex items-center justify-center gap-1.5 pt-0.5 text-[10px] text-slate-500 sm:pt-1 sm:text-xs">
                     <Lock className="h-3.5 w-3.5 text-emerald-600" aria-hidden="true" />
                     100% secure. Your details are never shared.
                   </p>
