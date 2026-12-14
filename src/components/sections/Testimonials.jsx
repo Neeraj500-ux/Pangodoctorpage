@@ -6,17 +6,17 @@ import VideoCard from "./VideoCard";
 // CONTENT - edit the text, links and image paths for this section here
 // =====================================================================
 // Add a video file to /public/videos and put its path in `video`.
-// While `video` is empty, the poster image is shown instead.
+// Empty entries stay as clean video placeholders until you add a source.
 const content = {
   eyebrow: "Still Not Sure?",
   heading: "Don’t Take Our Word For It. Hear It From Doctors Like You.",
   subheading: "Real Doctors Share Their Experience In Their Own Words.",
   enableSoundLabel: "Enable sound",
   videos: [
-    { video: "", poster: "/images/Dr Ashish Jain.webp", alt: "Doctor testimonial from Dr Ashish Jain" },
-    { video: "", poster: "/images/Dr Bhavna.webp", alt: "Doctor testimonial from Dr Bhavna" },
-    { video: "", poster: "/images/Dr Bhushan.webp", alt: "Doctor testimonial from Dr Bhushan" },
-    { video: "", poster: "/images/Dr Gulshan Rohra.webp", alt: "Doctor testimonial from Dr Gulshan Rohra" },
+    { id: "testimonial-1", video: "" },
+    { id: "testimonial-2", video: "" },
+    { id: "testimonial-3", video: "" },
+    { id: "testimonial-4", video: "" },
   ],
 };
 // =====================================================================
@@ -32,7 +32,7 @@ export default function Testimonials() {
       {/* Phones: swipe sideways. Tablets and up: 4 columns. */}
       <div className="stagger -mx-4 mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 md:mx-0 md:grid md:grid-cols-4 md:overflow-visible md:px-0">
         {content.videos.map((v) => (
-          <VideoCard key={v.poster} {...v} soundLabel={content.enableSoundLabel} className="w-[68%] shrink-0 snap-center sm:w-[45%] md:w-auto" />
+          <VideoCard key={v.id} {...v} soundLabel={content.enableSoundLabel} className="w-[68%] shrink-0 snap-center sm:w-[45%] md:w-auto" />
         ))}
       </div>
     </Section>

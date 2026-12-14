@@ -1,8 +1,8 @@
 import { useRef, useState } from "react";
 import { VolumeX, Volume2 } from "lucide-react";
 
-// One testimonial card. Plays the video if `video` is set, otherwise shows the poster image.
-export default function VideoCard({ video, poster, alt, soundLabel, className = "" }) {
+// One testimonial card. Empty sources remain a neutral placeholder until a video is added.
+export default function VideoCard({ video, soundLabel, className = "" }) {
   const ref = useRef(null);
   const [muted, setMuted] = useState(true);
 
@@ -14,9 +14,9 @@ export default function VideoCard({ video, poster, alt, soundLabel, className = 
   return (
     <div className={`relative overflow-hidden rounded-xl bg-white p-1.5 shadow-md shadow-violet-900/20 ring-1 ring-violet-200 ${className}`}>
       {video ? (
-        <video ref={ref} src={video} poster={poster} autoPlay loop muted playsInline className="aspect-[9/16] w-full rounded-lg object-cover" />
+        <video ref={ref} src={video} autoPlay loop muted playsInline className="aspect-[9/16] w-full rounded-lg object-cover" />
       ) : (
-        <img src={poster} alt={alt} className="aspect-[9/16] w-full rounded-lg object-cover" />
+        <div className="aspect-[9/16] w-full rounded-lg bg-violet-100" aria-label="Video placeholder" />
       )}
       {video && (
         <button
